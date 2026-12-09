@@ -1,0 +1,11 @@
+name = "FriendPack Lite"
+author = "coconut-shavings"
+version = "0.1.0-rc.1"
+pack-format = "packwiz:1.1.0"
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "dafbd92eae1b7bae45d8d6484578e33b2b6abbc76470e5a9611c680eac140d1b"
+[versions]
+minecraft = "1.20.1"
+fabric = "0.20.1"

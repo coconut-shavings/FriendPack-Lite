@@ -1,0 +1,18 @@
+FriendPack Lite RC1 | proxymidas.aternos.me | proposed, installation unverified
+
+1. Stop the server and download a world backup. Never open a 26.4 world in 1.20.1. Use a fresh world or a compatible backup. Stop if a reinstall would erase needed files.
+2. Software > Fabric. Confirm installed Minecraft 1.20.1 and loader 0.20.1. Options > Java version > 17. Check the startup log if the selector is absent.
+3. Mods > check exact Fabric builds before installing. If Create build 1744 is missing, stop and report the choices. Report any other mismatch too.
+   Required on both sides
+   create-fabric-6.0.8.1+build.1744-mc1.20.1.jar
+   fabric-api-0.92.13+1.20.1.jar
+   Performance
+   lithium-fabric-mc1.20.1-0.11.4.jar
+   ferritecore-6.0.1-fabric.jar
+   Keep Sodium, Indium and Mod Menu off the server.
+4. Worlds > active world > Datapacks. Upload vanilla-caves_legacy.zip by Neluxx intact before exploring. The metadata lists 1.20.1 but uses pack format 10. Check for warnings and verify with /datapack list enabled. Only new chunks change.
+5. Restart. Send installed Software, Java, mod filenames and enabled datapacks. Test joining and placing a Create block in a test world.
+Source for Vanilla Caves
+https://cdn.modrinth.com/data/4m0O1OFl/versions/qhdnCUpI/vanilla-caves_legacy.zip
+Prism > Add Instance > Import > select the Prism ZIP. Select Java 17. Enable Mod Menu in Edit > Mods if desired. Multiplayer > Add Server > proxymidas.aternos.me.
+Private snapshot. Packwiz source is separate and automatic updates are off. Use a fresh instance for future Packwiz setup to avoid duplicate JARs. Keep personal mods under distinct filenames. Options, configs, saves, resource packs and shaders are unmanaged. Back up before changing instances.

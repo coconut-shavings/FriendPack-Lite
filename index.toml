@@ -1,0 +1,36 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "60216e93e575d80eae98d12b53185d6dd6a22bfb4099fbb138e231cfc55e1e9c"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "bdc7bc41f6fbb8b7b4778dc70420a3af47fb529161f205cd1b66914514a1793d"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "b62205913365042ccf4e09cda8b73b07f9948050a26895be0bd0a09e56f5185d"
+metafile = true
+
+[[files]]
+file = "mods/indium.pw.toml"
+hash = "ab746fba2fabed729f961bc2a686b5c6cf64a3f04bb155d23b3752453498124f"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "c41b2dc05d3ff4fbdc574ad9c3c9334577789d7d7d2718e94452b6696e15bccb"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore.pw.toml"
+hash = "65bfc3f8d0e4b9057e772c0fb3890d9b8623f4920b4c0e05a5e38080aadf13a4"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "93aa5b149028fdfb7e5b22cebcd75d98bcf93e5524baf6d1a159538cbd58389a"
+metafile = true
