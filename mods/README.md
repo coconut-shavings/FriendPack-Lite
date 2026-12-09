@@ -1,3 +1,3 @@
-# FriendPack Lite mod metadata
+# FriendPack Lite 0.2.0
 
-Mod Menu is optional and off by default. Sodium and Indium are client-only. Keep personal additions outside the Packwiz index and avoid duplicate mod IDs. See the server manifest at the repository root for the exact Aternos targets.
+Mod Menu and JEI are included. Essential and BetterF3 default on but can be deselected. Other optional features start off. Keep personal mods under distinct filenames and avoid duplicate mod IDs. See the server manifest for Aternos targets.

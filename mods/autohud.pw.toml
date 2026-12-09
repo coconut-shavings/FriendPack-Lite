@@ -1,0 +1,17 @@
+name = "Auto HUD"
+filename = "autohud-8.13+1.20.1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/temczoTQ/versions/6dTs64zl/autohud-8.13%2B1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "459b304a3caf2e51efab8aa855e8884aca763cd74965f9db88ddbfe4d458b4171b15b64571f252f1be4ec3f9ff96597347569ceadf904d180622b851f2921886"
+
+[update.modrinth]
+mod-id = "temczoTQ"
+version = "6dTs64zl"
+
+[option]
+optional = true
+default = false
+description = "Hide idle HUD elements."

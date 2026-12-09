@@ -1,0 +1,17 @@
+name = "Essential"
+filename = "Essential_1-5-3_fabric_1-20-1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/k2ZPuTBm/versions/EWyXUCJC/Essential_1-5-3_fabric_1-20-1.jar"
+hash-format = "sha512"
+hash = "f47407e9dd7af19653112f9a90e8c05b2501a32e047afd2d42c8a0fdfac446fb511e259b710381dc107c15e2a9b2de71f52ad16fff422033a7b4155b27500ee8"
+
+[update.modrinth]
+mod-id = "k2ZPuTBm"
+version = "EWyXUCJC"
+
+[option]
+optional = true
+default = true
+description = "Social features and cosmetics. Connect to Aternos normally."

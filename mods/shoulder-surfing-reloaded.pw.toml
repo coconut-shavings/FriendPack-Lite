@@ -1,0 +1,17 @@
+name = "Shoulder Surfing Reloaded"
+filename = "ShoulderSurfing-Fabric-1.20.1-5.3.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kepjj2sy/versions/EkY61yzc/ShoulderSurfing-Fabric-1.20.1-5.3.1.jar"
+hash-format = "sha512"
+hash = "f3d1ba3f11f127202a833beae64fdddc4065392a2b63cbb8d4349bb40ad8b253ebbc54371979939aa756303147a88bfac6f04db7a13d0e2742d0f0a6d33e6d2f"
+
+[update.modrinth]
+mod-id = "kepjj2sy"
+version = "EkY61yzc"
+
+[option]
+optional = true
+default = false
+description = "Over-the-shoulder camera."
