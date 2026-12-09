@@ -1,4 +1,4 @@
-FriendPack Lite RC1 | proxymidas.aternos.me | proposed, installation unverified
+FriendPack Lite 0.2.0 | proxymidas.aternos.me | proposed, installation unverified
 
 1. Stop the server and download a world backup. Never open a 26.4 world in 1.20.1. Use a fresh world or a compatible backup. Stop if a reinstall would erase needed files.
 2. Software > Fabric. Confirm installed Minecraft 1.20.1 and loader 0.20.1. Options > Java version > 17. Check the startup log if the selector is absent.
@@ -14,5 +14,11 @@ FriendPack Lite RC1 | proxymidas.aternos.me | proposed, installation unverified
 5. Restart. Send installed Software, Java, mod filenames and enabled datapacks. Test joining and placing a Create block in a test world.
 Source for Vanilla Caves
 https://cdn.modrinth.com/data/4m0O1OFl/versions/qhdnCUpI/vanilla-caves_legacy.zip
-Prism > Add Instance > Import > select the Prism ZIP. Select Java 17. Enable Mod Menu in Edit > Mods if desired. Multiplayer > Add Server > proxymidas.aternos.me.
-Private snapshot. Packwiz source is separate and automatic updates are off. Use a fresh instance for future Packwiz setup to avoid duplicate JARs. Keep personal mods under distinct filenames. Options, configs, saves, resource packs and shaders are unmanaged. Back up before changing instances.
+Live client checks GitHub main on launch. Leave client-only mods off Aternos.
+Optional Fabric 1.20.1 server additions for richer HUD information, performance and proximity chat
+appleskin-fabric-mc1.20.1-2.5.2.jar
+Jade-1.20-Fabric-11.13.3.jar
+krypton-0.2.3.jar
+modernfix-fabric-5.25.2+mc1.20.1.jar
+voicechat-fabric-1.20.1-2.6.22.jar
+For Simple Voice Chat start once, stop, set port=-1 in config/voicechat/voicechat-server.properties and restart. Skip if using Geyser.
